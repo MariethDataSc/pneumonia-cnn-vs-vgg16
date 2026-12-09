@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Modelos entrenados (pesan demasiado; se mantiene solo el .gitkeep)
+models/*
+!models/.gitkeep
+
+# Datos descargados
+*.npz
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/

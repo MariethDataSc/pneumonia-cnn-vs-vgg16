@@ -1,0 +1,8 @@
+# Dependencias del proyecto (el notebook se ejecutó con TensorFlow 2.20.0)
+tensorflow>=2.16
+medmnist
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
